@@ -1,0 +1,70 @@
+
+=== Email Log ===
+Waktu: 2025-10-30 16:17:58
+Kepada: 12345cc4nn12345@gmail.com
+Subjek: Aktivasi Akun Admin Gudang
+Status: FAILED: SMTP Error: Could not authenticate.
+================
+
+=== Email Log ===
+Waktu: 2025-10-30 16:20:26
+Kepada: 12345cc4nn12345@gmail.com
+Subjek: Aktivasi Akun Admin Gudang
+Status: FAILED: SMTP Error: Could not authenticate.
+================
+
+=== Email Log ===
+Waktu: 2025-10-30 16:24:15
+Kepada: 13245cc4nn12345@gmail.com
+Subjek: Aktivasi Akun Admin Gudang
+Status: FAILED: SMTP Error: Could not authenticate.
+================
+
+=== Email Log ===
+Waktu: 2025-10-30 16:38:32
+Kepada: forgetf44@gmail.com
+Subjek: Aktivasi Akun Admin Gudang
+Status: FAILED: SMTP Error: Could not authenticate.
+================
+
+=== Email Log ===
+Waktu: 2025-10-30 16:39:00
+Kepada: hasukeyous@gmail.com
+Subjek: Aktivasi Akun Admin Gudang
+Status: FAILED: SMTP Error: Could not authenticate.
+================
+
+=== Email Log ===
+Waktu: 2025-10-30 16:42:51
+Kepada: hasukeyous@gmail.com
+Subjek: Aktivasi Akun Admin Gudang
+Status: SUCCESS
+================
+
+=== Email Log ===
+Waktu: 2025-10-30 16:45:50
+Kepada: hasukeyous@gmail.com
+Subjek: Aktivasi Akun Admin Gudang
+Status: SUCCESS
+================
+
+=== Email Log ===
+Waktu: 2025-10-30 16:48:06
+Kepada: hasukeyous@gmail.com
+Subjek: Aktivasi Akun Admin Gudang
+Status: SUCCESS
+================
+
+=== Email Log ===
+Waktu: 2025-10-30 16:50:46
+Kepada: hasukeyous@gmail.com
+Subjek: Reset Password Akun Admin Gudang
+Status: SUCCESS
+================
+
+=== Email Log ===
+Waktu: 2025-10-30 17:01:23
+Kepada: 12345c4n12345@gmail.com
+Subjek: Aktivasi Akun Admin Gudang
+Status: SUCCESS
+================
